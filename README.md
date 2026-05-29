@@ -5,9 +5,10 @@ Stack genérico que extrae los datos de generación de **cualquier planta** de t
 sobre **PostgreSQL**. Diseñado como **plantilla**: clónalo, pon el **nombre** de la planta en
 `TARGET_PLANTS` y listo.
 
-> Para una guía completa (arquitectura, código, troubleshooting y procedimiento para una
-> planta nueva paso a paso) abre [`GUIA_EXTRACCION_PLANTA.md`](./GUIA_EXTRACCION_PLANTA.md).
-> El playbook conceptual del portal está en [`EXTRACCION_GROWATT.md`](./EXTRACCION_GROWATT.md).
+> **Documentación**
+> - [`GUIA_NUEVO_REPO.md`](./GUIA_NUEVO_REPO.md) — cómo crear un **repositorio nuevo** desde este template para otra planta (clonar + reapuntar + `.env`).
+> - [`GUIA_EXTRACCION_PLANTA.md`](./GUIA_EXTRACCION_PLANTA.md) — guía completa: arquitectura, código, paso a paso y procedimiento §4 para extraer una planta dentro del MISMO despliegue.
+> - [`EXTRACCION_GROWATT.md`](./EXTRACCION_GROWATT.md) — playbook conceptual del portal (XHRs, mapeo, retención).
 
 ---
 
